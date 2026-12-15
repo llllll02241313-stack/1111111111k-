@@ -1,0 +1,19 @@
+{
+  "model_type": "minicpmo",
+  "architectures": [
+    "MiniCPMO"
+  ],
+  "auto_map": {
+    "AutoConfig": "configuration_minicpmo.MiniCPMOConfig",
+    "AutoModel": "modeling_minicpmo.MiniCPMO",
+    "AutoModelForCausalLM": "modeling_minicpmo.MiniCPMO"
+  },
+  "venus_config_ref": {
+    "repo_id": "inclusionAI/Realtime-Venus",
+    "repo_type": "model",
+    "filename": "config.yaml",
+    "revision": "15d5b420cd8557e9582d41a57a80af3e4de18e47",
+    "sha256": "f08995a8bc63d59b01835321128ee1bd05a8a74d91fc8d6ef54b5780fefe84dd",
+    "model": "audio"
+  }
+}

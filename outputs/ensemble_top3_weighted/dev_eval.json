@@ -1,0 +1,13 @@
+{
+  "method": "top-3 ensemble (weighted)",
+  "experiments": [
+    "hb_only_weighted",
+    "hb_only_baseline",
+    "hb_TF2048"
+  ],
+  "top1_accuracy": 0.698,
+  "macro_f1": 0.6597121692122636,
+  "simple_avg_top1": 0.692,
+  "weighted_avg_top1": 0.698,
+  "n_samples": 500
+}

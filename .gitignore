@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 大模型权重文件的原始下载 (但 .pt 保留, 那是训练好的)
+*.safetensors
+*.bin
+*.h5
+*.ckpt
+
+# 数据
+*.wav
+*.mp3
+*.parquet
+*.zip
+predictions_final.zip
+
+# OS
+.DS_Store
+Thumbs.db

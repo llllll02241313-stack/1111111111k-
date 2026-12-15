@@ -1,0 +1,13 @@
+{
+  "method": "5-model softmax ensemble",
+  "experiments": [
+    "hb_only_weighted",
+    "hb_only_baseline",
+    "hb_center",
+    "hb_first",
+    "hb_TF2048"
+  ],
+  "top1_accuracy": 0.68,
+  "macro_f1": 0.6526300098978841,
+  "n_samples": 500
+}

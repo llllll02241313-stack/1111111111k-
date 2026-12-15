@@ -1,0 +1,98 @@
+{
+  "final_dev_top1": 0.84,
+  "method": "CONT×2.0 加权贪心 k=9",
+  "n_models": 9,
+  "per_class_recall": {
+    "WAIT": 0.7831325301204819,
+    "RESPOND": 0.9270833333333334,
+    "CONTINUE": 0.8571428571428571,
+    "YIELD": 0.7441860465116279
+  },
+  "confusion_matrix": [
+    [
+      130,
+      36,
+      0,
+      0
+    ],
+    [
+      14,
+      178,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      48,
+      8
+    ],
+    [
+      0,
+      0,
+      22,
+      64
+    ]
+  ],
+  "selected_models": [
+    {
+      "name": "pR34_mix0.2_2025",
+      "solo": 0.804
+    },
+    {
+      "name": "mild_123",
+      "solo": 0.744
+    },
+    {
+      "name": "full1280_42",
+      "solo": 0.786
+    },
+    {
+      "name": "Res18Mixup_42",
+      "solo": 0.78
+    },
+    {
+      "name": "pR34_mix0.2_2024",
+      "solo": 0.794
+    },
+    {
+      "name": "Res18_123",
+      "solo": 0.784
+    },
+    {
+      "name": "mild_7",
+      "solo": 0.766
+    },
+    {
+      "name": "PtR34_7",
+      "solo": 0.782
+    },
+    {
+      "name": "mild_8888",
+      "solo": 0.734
+    }
+  ],
+  "errors": [
+    {
+      "from": "WAIT",
+      "to": "RESP",
+      "count": 36
+    },
+    {
+      "from": "YIELD",
+      "to": "CONT",
+      "count": 22
+    },
+    {
+      "from": "RESP",
+      "to": "WAIT",
+      "count": 14
+    },
+    {
+      "from": "CONT",
+      "to": "YIELD",
+      "count": 8
+    }
+  ],
+  "online_conservative_estimate": 0.825
+}

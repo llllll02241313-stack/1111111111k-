@@ -1,0 +1,49 @@
+{
+  "final_top1": 0.84,
+  "method": "CONTx2.0 + WavLM BiLSTM",
+  "k": 9,
+  "models": [
+    "_probs_pr34_mix0.2/pR34_mix0.2_2025",
+    "_probs_mild/mild_123",
+    "_probs_full1280/full1280_42",
+    "_probs_pretrained/Res18Mixup_42",
+    "_probs_pr34_mix0.2/pR34_mix0.2_2024",
+    "_probs_arch/Res18_123",
+    "_probs_mild/mild_7",
+    "_probs_pt50/PtR34_7",
+    "_probs_mild/mild_8888"
+  ],
+  "per_class_recall": {
+    "0": 0.7831325301204819,
+    "1": 0.9270833333333334,
+    "2": 0.8571428571428571,
+    "3": 0.7441860465116279
+  },
+  "confusion_matrix": [
+    [
+      130,
+      36,
+      0,
+      0
+    ],
+    [
+      14,
+      178,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      48,
+      8
+    ],
+    [
+      0,
+      0,
+      22,
+      64
+    ]
+  ],
+  "timestamp": "2026-12-14 17:01:10"
+}
